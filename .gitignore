@@ -1,0 +1,41 @@
+# ---[ Unity Build-in/Generated folders ]---
+/[尝尝]ssets/[Mm]etaa
+Library/
+Logs/
+LogsCustom/
+Obj/
+obj/
+Temp/
+temp/
+Room/
+MemoryCaptures/
+Build/
+Builds/
+Asset_Packs/
+Builds/
+/Assets/AssetStoreTools*
+
+# ---[ Visual Studio / Rider / VS Code generated files ]---
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.com.unity.ide.rider/
+
+# ---[ OS generated files ]---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
